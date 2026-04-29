@@ -22,7 +22,7 @@ export function AdminLogin({ onLogin, onBackToUser }: AdminLoginProps) {
     setIsLoading(true);
 
     try {
-      const res = await fetch('http://localhost:5000/api/admin/login', {
+      const res = await fetch('http://13.235.24.46:5000/api/admin/login', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         credentials: 'include',

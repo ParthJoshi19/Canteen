@@ -35,8 +35,8 @@ export function QueueDisplay({ refreshInterval = 5000 }: QueueDisplayProps) {
   const fetchQueueData = async () => {
     try {
       const [allRes, posRes] = await Promise.all([
-        fetch('http://localhost:5000/api/orders/queue/all', { credentials: 'include' }),
-        fetch('http://localhost:5000/api/orders/queue/position', { credentials: 'include' })
+        fetch('http://13.235.24.46:5000/api/orders/queue/all', { credentials: 'include' }),
+        fetch('http://13.235.24.46:5000/api/orders/queue/position', { credentials: 'include' })
       ]);
 
       if (allRes.ok) {

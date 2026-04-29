@@ -34,7 +34,7 @@ export function Signup({ onSignup, onSwitchToLogin }: SignupProps) {
     setIsLoading(true);
 
     try {
-      const res = await fetch('http://localhost:5000/api/auth/register', {
+      const res = await fetch('http://13.235.24.46:5000/api/auth/register', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         credentials: 'include',
